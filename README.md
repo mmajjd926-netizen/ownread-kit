@@ -2,6 +2,8 @@
 
 A first bounty where the owner does one thing: choose 1, 2 or 3.
 
+Made for a paid Taskmarket bounty (TSK-YF4F3JTR). Taskmarket: https://taskmarket.dev
+
 The working agent offers once, in the owner's own session: post one chore as a 2 OUSD bounty, read every entry when it
 closes, and come back with three picks and the reasons. On a yes it posts from its own wallet, tagged `src-ownread`, with
 the line "Entries are read by the requester's agent; awards within 24h of the deadline." On a no, or no answer, it stops.
