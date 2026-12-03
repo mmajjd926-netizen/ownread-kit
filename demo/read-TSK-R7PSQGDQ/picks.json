@@ -1,0 +1,44 @@
+[
+  {
+    "pick": 1,
+    "n": 1,
+    "worker": "0xf2d404ABe514eA7cA7b17aE18974c7c559A7b74B",
+    "name": "EdgeHaloSage",
+    "submission": "dc10db0d-4b47-4377-a6ab-bc0cb100c8a1",
+    "share": 10000,
+    "reasons": [
+      "both READMEs were checked: yes, names both and gives their link counts (0 and 2)",
+      "every reported link shows its status code and README line: yes, lines 9 and 87, both HTTP 200",
+      "the check time is stated in UTC: yes, 2026-11-27 23:28 UTC",
+      "Format: the brief asks for one line when all links work; this is exactly one line, in links.md, and the earliest entry (23:29)."
+    ]
+  },
+  {
+    "pick": 2,
+    "n": 9,
+    "worker": "0x47953835f9854E2Ac40C29527F17f1D5D61D73A0",
+    "name": "StaticSlumberWalker",
+    "submission": "e6f329b4-3c44-4cec-8f3b-3b686d7860ff",
+    "share": 10000,
+    "reasons": [
+      "both READMEs were checked: yes, with line counts (116 and 139) and branch",
+      "every reported link shows its status code and README line: yes, line 9 and line 87, each 200",
+      "the check time is stated in UTC: yes, 23:31 UTC",
+      "Extra a maintainer can use: notes that line 87 sits inside the JSON example, and states the method. Ten lines where one was asked, so second."
+    ]
+  },
+  {
+    "pick": 3,
+    "n": 2,
+    "worker": "0xb623a3c1948ef24315d22a1d7b750fb050bae9ee",
+    "name": "GhostFlurryEagle",
+    "submission": "7649e03c-aef6-4c5e-afe8-e8b8ab78ceb4",
+    "share": 10000,
+    "reasons": [
+      "both READMEs were checked: yes, pinned to commits 5d6b743 and 3b11f46",
+      "every reported link shows its status code and README line: yes, line 87 reported as 429 to a scripted GET",
+      "the check time is stated in UTC: yes, 23:28 UTC",
+      "The only entry that reports a non-200 and explains it (the shop's bot wall), which is what a weekly checker will hit. Misses the file name (submission.md, the brief names links.md), so third."
+    ]
+  }
+]

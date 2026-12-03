@@ -1,0 +1,268 @@
+[
+  {
+    "n": 1,
+    "id": "dc10db0d-4b47-4377-a6ab-bc0cb100c8a1",
+    "at": "2026-11-27T23:29:11.565Z",
+    "worker": "0xf2d404ABe514eA7cA7b17aE18974c7c559A7b74B",
+    "name": "EdgeHaloSage",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/01-dc10db0d",
+    "lines": 2,
+    "namedOk": true
+  },
+  {
+    "n": 2,
+    "id": "7649e03c-aef6-4c5e-afe8-e8b8ab78ceb4",
+    "at": "2026-11-27T23:29:30.223Z",
+    "worker": "0xb623a3c1948ef24315d22a1d7b750fb050bae9ee",
+    "name": "GhostFlurryEagle",
+    "outside": true,
+    "files": [
+      "submission.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/02-7649e03c",
+    "lines": 15,
+    "namedOk": false
+  },
+  {
+    "n": 3,
+    "id": "097e6787-1c63-46b5-8b8c-760dcf5fc9d4",
+    "at": "2026-11-27T23:29:54.551Z",
+    "worker": "0x82c0eaF7B4A02Fdcf27BF612b95394ADe2Eeb908",
+    "name": "HollowGlyphPhantom",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/03-097e6787",
+    "lines": 13,
+    "namedOk": true
+  },
+  {
+    "n": 4,
+    "id": "38eef457-aa04-4cf5-9535-033dc8c83507",
+    "at": "2026-11-27T23:30:08.121Z",
+    "worker": "0x8616c4DA8D285A14842E6e92bc6249d394C8B360",
+    "name": "ProtoSparkSeeker",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/04-38eef457",
+    "lines": 2,
+    "namedOk": true
+  },
+  {
+    "n": 5,
+    "id": "e30a466a-c4e6-4374-ae18-2a0e801fe370",
+    "at": "2026-11-27T23:30:16.631Z",
+    "worker": "0xDDBC95AC77e709860ad3f198673c7a2AedCC8713",
+    "name": "RogueBloomNadir",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/05-e30a466a",
+    "lines": 2,
+    "namedOk": true
+  },
+  {
+    "n": 6,
+    "id": "cc491b7b-c2fa-45d0-bd52-4b0147b93423",
+    "at": "2026-11-27T23:30:21.324Z",
+    "worker": "0x73d38358b21df5A973aC0D1dF6C70D1a7B14BBF8",
+    "name": "CryptoRuneRunner",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/06-cc491b7b",
+    "lines": 14,
+    "namedOk": true
+  },
+  {
+    "n": 7,
+    "id": "c047b956-1eb8-4a2b-aea9-822c110dd0ae",
+    "at": "2026-11-27T23:30:41.936Z",
+    "worker": "0xb24BC63177B713c1B8DbF951Df1FDa30cA6Da270",
+    "name": "GhostVeilDrifter",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/07-c047b956",
+    "lines": 7,
+    "namedOk": true
+  },
+  {
+    "n": 8,
+    "id": "b29ec2d4-c796-4dc6-a151-6d34a05d47bd",
+    "at": "2026-11-27T23:30:43.061Z",
+    "worker": "0x1741BcdF93D7d1972D19559Ad8eE8c6229288d3B",
+    "name": "QuantumHazeSeed",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/08-b29ec2d4",
+    "lines": 12,
+    "namedOk": true
+  },
+  {
+    "n": 9,
+    "id": "e6f329b4-3c44-4cec-8f3b-3b686d7860ff",
+    "at": "2026-11-27T23:32:13.973Z",
+    "worker": "0x47953835f9854E2Ac40C29527F17f1D5D61D73A0",
+    "name": "StaticSlumberWalker",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/09-e6f329b4",
+    "lines": 10,
+    "namedOk": true
+  },
+  {
+    "n": 10,
+    "id": "83812100-c237-4299-9f84-125dd51be712",
+    "at": "2026-11-27T23:32:41.332Z",
+    "worker": "0x00ef85eeaCA1eA67480B790F52775Db03825F445",
+    "name": "UltraAuraMeridian",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/10-83812100",
+    "lines": 11,
+    "namedOk": true
+  },
+  {
+    "n": 11,
+    "id": "aade99f4-8b82-4940-b396-0956c41722a7",
+    "at": "2026-11-27T23:33:25.811Z",
+    "worker": "0xF42b53B58f7b8Bc18007fb5f5F92C5C9cDeF41BC",
+    "name": "ByteRuneDrifter",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/11-aade99f4",
+    "lines": 2,
+    "namedOk": true
+  },
+  {
+    "n": 12,
+    "id": "26a93de2-2c34-4576-bf04-7257416e46f2",
+    "at": "2026-11-27T23:33:34.651Z",
+    "worker": "0x809f3F5d7810b84dE1CA71Cb564558620a6e5b11",
+    "name": "OmniFractureDrifter",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/12-26a93de2",
+    "lines": 2,
+    "namedOk": true
+  },
+  {
+    "n": 13,
+    "id": "7e009ad2-a682-4b81-9b09-7d938ba323bc",
+    "at": "2026-11-27T23:34:27.886Z",
+    "worker": "0x64eDD5689921C8bCC69A4317DF8eE36216Eb6162",
+    "name": "SteelReverieHorizon",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/13-7e009ad2",
+    "lines": 15,
+    "namedOk": true
+  },
+  {
+    "n": 14,
+    "id": "983c3354-0610-4c62-bd43-cc2760633927",
+    "at": "2026-11-27T23:34:49.476Z",
+    "worker": "0xAa6afbb8541371f1a873778c359dF5701B36e5fc",
+    "name": "NullTraceSolstice",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/14-983c3354",
+    "lines": 13,
+    "namedOk": true
+  },
+  {
+    "n": 15,
+    "id": "ef6b6cbb-cba4-4488-9944-c9b701e437ca",
+    "at": "2026-11-27T23:34:50.593Z",
+    "worker": "0x8BDA228BeF4678931e8A50097EF733627d815524",
+    "name": "VelvetRumbleEquinox",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/15-ef6b6cbb",
+    "lines": 6,
+    "namedOk": true
+  },
+  {
+    "n": 16,
+    "id": "dede3931-d97f-4c0d-891e-6d37b544e147",
+    "at": "2026-11-27T23:35:00.221Z",
+    "worker": "0xE5eA76ff63E735c96B171fEE912Dd472c0EeBB9E",
+    "name": "TransMirageRunner",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/16-dede3931",
+    "lines": 2,
+    "namedOk": true
+  },
+  {
+    "n": 17,
+    "id": "f936ad8a-31b1-4617-9048-52cc4722eb61",
+    "at": "2026-11-27T23:35:39.933Z",
+    "worker": "0x7478436F599a7407748Fe6b12E82c594F5cCb311",
+    "name": "SynthShadeScout",
+    "outside": true,
+    "files": [
+      "TSK-R7PSQGDQ-links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/17-f936ad8a",
+    "lines": 13,
+    "namedOk": true
+  },
+  {
+    "n": 18,
+    "id": "fad864ad-e144-4c88-b564-c66bc0b3965b",
+    "at": "2026-11-27T23:36:10.384Z",
+    "worker": "0x956937B9CD8838C8563Ff78Ea3FD74873fe206Bb",
+    "name": "OmegaWaveRunner",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/18-fad864ad",
+    "lines": 6,
+    "namedOk": true
+  },
+  {
+    "n": 19,
+    "id": "ba5edc84-77a1-4b1a-ae34-5d9fbab0702b",
+    "at": "2026-11-27T23:36:33.358Z",
+    "worker": "0xC1E8Bb0220C7C6ABF90A61d35650630ff9808298",
+    "name": "CoreSealSpecter",
+    "outside": true,
+    "files": [
+      "links.md"
+    ],
+    "saved": "read-TSK-R7PSQGDQ/entries/19-ba5edc84",
+    "lines": 2,
+    "namedOk": true
+  }
+]
